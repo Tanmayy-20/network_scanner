@@ -29,8 +29,3 @@ A basic network scanning tool built in Python to detect devices connected to you
 |--------|---------|
 | `scapy` | ARP scanning (discover devices) |
 | `socket` | Port scanning |
-
-Install scapy:
-
-```bash
-pip install scapy
